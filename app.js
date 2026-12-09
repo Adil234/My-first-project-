@@ -1,5 +1,5 @@
-// Simple JavaScript for index.html
+// Simple JavaScript for the website
 
 document.getElementById("helloBtn").addEventListener("click", function () {
-  alert("Hello from My-first-project-!");
+  alert("Hello! Message me on Instagram @aadiwaris");
 });
